@@ -19,9 +19,9 @@
    Tokens follow the WHS teacher site: school navy, gold, faculty colour as the wash. */
 :root{
   --page:#eef2f7; --surface:#ffffff; --surface-2:#f6f9fc; --surface-3:#e9eff7;
-  --ink:#16213a; --ink-soft:#56627a; --ink-faint:#7b879c;
+  --ink:#16213a; --ink-soft:#56627a; --ink-faint:#5d6980;
   --line:#dbe3ee; --line-strong:#c3cfdf;
-  --navy:#002066; --brand-ink:#002066; --gold:#a8843f; --gold-wash:#f6efe1;
+  --navy:#002066; --brand-ink:#002066; --gold:#a8843f; --gold-ink:#7a5c1e; --gold-wash:#f6efe1;
   --warn-bg:#fff4e0; --warn-ink:#7a4a00; --ok:#15803d; --bad:#b91c1c;
   --fac:#7900CC; --fac-light:#F5EFFF;
   --font:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;
@@ -29,16 +29,16 @@
 }
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
   --page:#070d1a; --surface:#101a2e; --surface-2:#16233c; --surface-3:#1c2b48;
-  --ink:#e4e9f2; --ink-soft:#a0adc2; --ink-faint:#7a879d;
+  --ink:#e4e9f2; --ink-soft:#a0adc2; --ink-faint:#94a1b6;
   --line:#22334f; --line-strong:#33476b;
-  --brand-ink:#a9c1ec; --gold:#dbbb7d; --gold-wash:#2a2416;
+  --brand-ink:#a9c1ec; --gold:#dbbb7d; --gold-ink:#dbbb7d; --gold-wash:#2a2416;
   --warn-bg:#2c2110; --warn-ink:#fcd58a; --ok:#4ade80; --bad:#fca5a5;
   --fac:#b07ae6; --fac-light:#1c1830; color-scheme:dark; } }
 :root[data-theme="dark"]{
   --page:#070d1a; --surface:#101a2e; --surface-2:#16233c; --surface-3:#1c2b48;
-  --ink:#e4e9f2; --ink-soft:#a0adc2; --ink-faint:#7a879d;
+  --ink:#e4e9f2; --ink-soft:#a0adc2; --ink-faint:#94a1b6;
   --line:#22334f; --line-strong:#33476b;
-  --brand-ink:#a9c1ec; --gold:#dbbb7d; --gold-wash:#2a2416;
+  --brand-ink:#a9c1ec; --gold:#dbbb7d; --gold-ink:#dbbb7d; --gold-wash:#2a2416;
   --warn-bg:#2c2110; --warn-ink:#fcd58a; --ok:#4ade80; --bad:#fca5a5;
   --fac:#b07ae6; --fac-light:#1c1830; color-scheme:dark; }
 
@@ -50,7 +50,7 @@ a{color:var(--brand-ink)}
 /* header */
 header{background:linear-gradient(135deg,#002066 0%,#00133d 100%);color:#fff}
 header .wrap{padding-block:1.1rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}
-.eyebrow{font-size:.625rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:#d9bd84;margin:0}
+.eyebrow{font-size:.6875rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:#d9bd84;margin:0}
 h1{font-size:1.45rem;font-weight:800;margin:.1rem 0 0;letter-spacing:-.01em;text-wrap:balance}
 .sub{font-size:.8125rem;color:#c8d4ea;margin:.2rem 0 0}
 .sub .decide{background:#ffd54a;color:#00133d;font-weight:700;padding:.05rem .4rem;border-radius:4px;white-space:nowrap}
@@ -74,7 +74,7 @@ main{padding-block:1.25rem 7rem;display:grid;gap:1rem}
 .step-n{display:inline-grid;place-items:center;width:1.6rem;height:1.6rem;border-radius:999px;background:var(--fac);
   color:#fff;font-size:.75rem;font-weight:900;flex:none}
 .hint{font-size:.8125rem;color:var(--ink-soft);margin:.2rem 0 .7rem;max-width:62ch}
-.lbl{display:block;font-size:.625rem;font-weight:900;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-soft);margin:0 0 .3rem}
+.lbl{display:block;font-size:.6875rem;font-weight:900;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-soft);margin:0 0 .3rem}
 .req{color:var(--bad);font-weight:900}
 .opt{color:var(--ink-faint);font-weight:700}
 
@@ -101,7 +101,7 @@ main{padding-block:1.25rem 7rem;display:grid;gap:1rem}
 .pill:hover{border-color:var(--pc,var(--fac))}
 .pill[aria-pressed="true"]{background:var(--pc,var(--fac));border-color:var(--pc,var(--fac));color:#fff;font-weight:800}
 .pill[disabled]{opacity:.5;cursor:default;border-style:dashed}
-.soon{font-size:.55rem;font-weight:900;letter-spacing:.08em;text-transform:uppercase;opacity:.75;margin-left:.2rem}
+.soon{font-size:.6875rem;font-weight:900;letter-spacing:.08em;text-transform:uppercase;opacity:.75;margin-left:.2rem}
 .lvl{--pc:#002066}
 :root[data-theme="dark"] .lvl{--pc:#3b6fc4}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .lvl{--pc:#3b6fc4}}
@@ -116,14 +116,14 @@ main{padding-block:1.25rem 7rem;display:grid;gap:1rem}
 .std-top{display:flex;align-items:center;gap:.45rem;font-size:.6875rem}
 .code{font-family:var(--mono);font-weight:700;color:var(--brand-ink)}
 .ref{font-family:var(--mono);color:var(--ink-faint)}
-.badge{font-size:.55rem;font-weight:900;letter-spacing:.07em;text-transform:uppercase;padding:.12rem .45rem;border-radius:999px;
+.badge{font-size:.6875rem;font-weight:900;letter-spacing:.07em;text-transform:uppercase;padding:.12rem .45rem;border-radius:999px;
   background:var(--warn-bg);color:var(--warn-ink)}
 .cr{margin-left:auto;font-weight:800;color:var(--ink-soft)}
 .std-title{font-size:.875rem;font-weight:700;line-height:1.35}
 .std.off{cursor:default;opacity:.62;border-style:dashed}
 .std.off:hover{border-color:var(--line)}
 .badge.off{background:var(--line);color:var(--ink-soft,var(--ink))}
-.std-ver{font-size:.6875rem;color:var(--ink-faint)}
+.std-ver{font-size:.75rem;color:var(--ink-faint)}
 
 /* fields */
 .grid2{display:grid;gap:1rem;grid-template-columns:1fr 1fr}
@@ -140,6 +140,7 @@ textarea.field{resize:vertical;line-height:1.5}
 .x{font:inherit;background:none;border:1px solid var(--line-strong);color:var(--ink-soft);border-radius:.4rem;
   width:2rem;height:2.1rem;cursor:pointer;flex:none}
 .x:hover{border-color:var(--bad);color:var(--bad)}
+.comp textarea.field{resize:none;overflow:hidden;min-height:2.1rem;line-height:1.35}
 .link-btn{font:inherit;font-size:.75rem;font-weight:800;background:none;border:0;color:var(--brand-ink);
   cursor:pointer;padding:.3rem 0;text-decoration:underline}
 
@@ -164,14 +165,14 @@ textarea.field{resize:vertical;line-height:1.5}
 .band{border:1px solid var(--line);border-top:4px solid var(--navy);border-radius:.5rem;padding:.6rem .7rem;background:var(--surface)}
 :root[data-theme="dark"] .band{border-top-color:#4d7fd6}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .band{border-top-color:#4d7fd6}}
-.band b{display:block;font-size:.625rem;letter-spacing:.1em;text-transform:uppercase;color:var(--brand-ink);margin-bottom:.25rem}
-.gtag{display:inline-block;font-size:.55rem;font-weight:900;letter-spacing:.07em;text-transform:uppercase;
+.band b{display:block;font-size:.6875rem;letter-spacing:.1em;text-transform:uppercase;color:var(--brand-ink);margin-bottom:.25rem}
+.gtag{display:inline-block;font-size:.6875rem;font-weight:900;letter-spacing:.07em;text-transform:uppercase;
   padding:.1rem .4rem;border-radius:999px;vertical-align:1px}
 .gtag.req{background:var(--navy);color:#fff}
 :root[data-theme="dark"] .gtag.req{background:#4d7fd6}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .gtag.req{background:#4d7fd6}}
 .gtag.ind{background:var(--surface-3);color:var(--ink-soft);border:1px solid var(--line-strong)}
-.gsrc{font-size:.6875rem;font-weight:700;color:var(--ink-faint)}
+.gsrc{font-size:.75rem;font-weight:700;color:var(--ink-faint)}
 .ex{border-left:3px solid var(--gold);padding-left:.7rem}
 .ex b{font-size:.75rem}
 .ex .miss{color:var(--ink-soft);margin-top:.25rem}
@@ -187,9 +188,12 @@ textarea.field{resize:vertical;line-height:1.5}
 .btn-copy{background:#4338ca;color:#fff;border-color:#4338ca}
 .btn-copy:hover{background:#3730a3}
 .btn-copy.ok{background:var(--ok);border-color:var(--ok)}
+.acts.empty .btn{opacity:.5;cursor:not-allowed}
+.acts .why{font-size:.8125rem;font-weight:700;color:var(--warn-ink);flex-basis:100%}
+.acts:not(.empty) .why{display:none}
 .btn-ai{background:var(--surface);color:var(--ink);border-color:var(--line-strong);font-size:.75rem}
 .btn-ai:hover{border-color:var(--fac)}
-.meta{font-size:.6875rem;color:var(--ink-faint);margin-left:auto;font-variant-numeric:tabular-nums}
+.meta{font-size:.75rem;color:var(--ink-faint);margin-left:auto;font-variant-numeric:tabular-nums}
 
 .howto{display:grid;gap:.6rem;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:1rem}
 @media (max-width:860px){.howto{grid-template-columns:1fr 1fr}}
@@ -205,7 +209,7 @@ textarea.field{resize:vertical;line-height:1.5}
 .purpose[aria-pressed="true"]{border-color:var(--fac);box-shadow:0 0 0 3px color-mix(in srgb,var(--fac) 22%,transparent)}
 .purpose b{font-size:.9375rem;color:var(--brand-ink)}
 .purpose span{font-size:.75rem;color:var(--ink-soft)}
-.purpose em{font-style:normal;font-size:.625rem;font-weight:900;letter-spacing:.08em;text-transform:uppercase;justify-self:start;
+.purpose em{font-style:normal;font-size:.6875rem;font-weight:900;letter-spacing:.08em;text-transform:uppercase;justify-self:start;
   padding:.2rem .55rem;border-radius:999px;background:color-mix(in srgb,var(--fac) 16%,var(--surface));color:var(--fac)}
 .purpose[aria-pressed="true"] em{background:var(--fac);color:#fff}
 .purpose em span{color:inherit;font-size:inherit}
@@ -217,15 +221,15 @@ body[data-kind="exam"] .k-int, body[data-kind="info"] .k-int, body:not([data-kin
 body:not([data-kind="info"]) .k-info, body[data-kind="info"] .ai-only{display:none !important}
 .kinds{display:flex;flex-wrap:wrap;gap:.6rem 2.2rem;align-items:flex-end;margin-bottom:.9rem}
 .kgroup{display:grid;gap:.3rem}
-.kgroup-t{font-size:.625rem;font-weight:900;letter-spacing:.1em;text-transform:uppercase;color:var(--brand-ink)}
-.kgroup.info .kgroup-t{color:var(--gold)}
+.kgroup-t{font-size:.6875rem;font-weight:900;letter-spacing:.1em;text-transform:uppercase;color:var(--brand-ink)}
+.kgroup.info .kgroup-t{color:var(--gold-ink)}
 .kgroup .kind{margin-bottom:0}
 .kind.kind-info{border-color:var(--gold)}
-.kind.kind-info button{color:var(--gold)}
-.kind.kind-info button[aria-pressed="true"]{background:var(--gold);color:#fff}
+.kind.kind-info button{color:var(--gold-ink)}
+.kind.kind-info button[aria-pressed="true"]{background:var(--gold-ink);color:var(--surface)}
 .info-head{padding:1rem 1.1rem;border-bottom:1px solid var(--line);background:var(--gold-wash)}
 .info-head h3{font-size:1.05rem;letter-spacing:0;text-transform:none;color:var(--brand-ink);margin:.15rem 0 .3rem}
-.info-head .k{font-size:.625rem;font-weight:900;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+.info-head .k{font-size:.6875rem;font-weight:900;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-ink)}
 .info-head p{font-size:.8125rem;margin:0;color:var(--ink-soft)}
 #sinfo .acts{margin:0 0 .8rem}
 /* ---- Standards information tab: readable cards (Build 18.3) ---- */
@@ -273,7 +277,7 @@ body:not([data-kind="info"]) .k-info, body[data-kind="info"] .ai-only{display:no
 :root[data-theme="dark"] #info .gate-h{color:#0b1220}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) #info .gate-h{color:#0b1220}}
 #info .gate-h + ul{margin-bottom:.2rem}
-#info .gtag{font-size:.625rem;padding:.15rem .5rem}
+#info .gtag{font-size:.6875rem;padding:.15rem .5rem}
 #info .src a{font-size:.9375rem}
 @media print{ #info{gap:.6rem} #info section{break-inside:avoid} }
 
@@ -286,7 +290,7 @@ body:not([data-kind="info"]) .k-info, body[data-kind="info"] .ai-only{display:no
 .kind{display:inline-flex;border:2px solid var(--line-strong);border-radius:.7rem;overflow:hidden;margin-bottom:.8rem}
 .kind button{font:inherit;font-size:.8125rem;font-weight:800;padding:.55rem 1rem;border:0;background:var(--surface);color:var(--ink-soft);cursor:pointer}
 .kind button[aria-pressed="true"]{background:var(--brand-ink);color:var(--surface)}
-.kind button small{display:block;font-size:.625rem;font-weight:700;opacity:.8}
+.kind button small{display:block;font-size:.6875rem;font-weight:700;opacity:.8}
 .docpick{display:grid;gap:.5rem;margin-bottom:1.1rem}
 .docpick .doc{border:1px solid var(--line);border-radius:.6rem;padding:.6rem .75rem;background:var(--surface)}
 .docpick .doc .lbl{margin-bottom:.35rem}
@@ -301,7 +305,7 @@ body:not([data-kind="info"]) .k-info, body[data-kind="info"] .ai-only{display:no
 .gate{background:var(--warn-bg);color:var(--warn-ink);border-radius:.5rem;padding:.6rem .75rem;margin-bottom:.7rem}
 .gate small{color:inherit;opacity:.85}
 .warnline{font-size:.75rem;font-weight:800;color:var(--bad);margin:.3rem 0 0}
-footer{font-size:.6875rem;color:var(--ink-faint);text-align:center;padding-bottom:2rem}
+footer{font-size:.75rem;color:var(--ink-faint);text-align:center;padding-bottom:2rem}
 footer p{max-width:60ch;margin:.4rem auto}
 :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
@@ -336,7 +340,7 @@ footer p{max-width:60ch;margin:.4rem auto}
     <ul>
       <li>The Ministry and NZQA position is that AI may support marking but must not replace your professional judgement, and the Ministry discourages relying on it for summative internal marking. Treat every grade this produces as a second opinion to test against your own and your department's.</li>
       <li>Use Gemini signed in with your school Google account, not a personal free account that may train on what you upload.</li>
-      <li>Never include NSNs, and consider initials or codes instead of full names. Step 3 lets you choose.</li>
+      <li>Never include NSNs, and consider initials or codes instead of full names. Step 4 lets you choose.</li>
     </ul>
     <div class="note-ok"><button type="button" class="btn-ok" data-ok="privacy">OK</button></div>
   </div>
@@ -560,6 +564,7 @@ footer p{max-width:60ch;margin:.4rem auto}
       <button class="btn btn-copy" id="copy" type="button">Copy prompt</button>
       <a class="btn btn-ai" href="https://gemini.google.com/app" target="_blank" rel="noopener" data-launch title="Copies the prompt and opens Gemini">Copy &amp; open Gemini ↗</a>
       <span class="meta" id="pmeta"></span>
+      <span class="why" id="why" role="status"></span>
     </div>
     <div class="howto">
       <div class="how"><b>1 · Paste</b>Open Gemini with your school Google account, start a new chat and paste the prompt.</div>
@@ -782,12 +787,14 @@ function pickStd(code){
 function renderComps(){
   $('comps').innerHTML = comps.map((c,i) => `
     <div class="comp"><span class="num">${String.fromCharCode(65+i)}</span>
-      <input class="field" data-i="${i}" value="${esc(c)}" aria-label="Task ${i+1}">
+      <textarea class="field" rows="1" data-i="${i}" aria-label="Task ${i+1}">${esc(c)}</textarea>
       <button class="x" data-x="${i}" type="button" aria-label="Remove task ${i+1}">×</button></div>`).join('');
-  $('comps').querySelectorAll('input').forEach(inp => inp.oninput = () => { comps[+inp.dataset.i] = inp.value; build(); });
+  const fit = t => { t.style.height = 'auto'; t.style.height = t.scrollHeight + 2 + 'px'; };
+  $('comps').querySelectorAll('textarea').forEach(inp => { fit(inp);
+    inp.oninput = () => { if(/[\r\n]/.test(inp.value)) inp.value = inp.value.replace(/[\r\n]+/g,' '); comps[+inp.dataset.i] = inp.value; fit(inp); build(); }; });
   $('comps').querySelectorAll('.x').forEach(b => b.onclick = () => { comps.splice(+b.dataset.x,1); renderComps(); build(); });
 }
-$('add-comp').onclick = () => { comps.push(''); renderComps(); const ins = $('comps').querySelectorAll('input'); ins[ins.length-1].focus(); };
+$('add-comp').onclick = () => { comps.push(''); renderComps(); const ins = $('comps').querySelectorAll('textarea'); ins[ins.length-1].focus(); };
 CHECKS.forEach(c => $(c).addEventListener('change', build));
 FIELDS.forEach(f => $(f).addEventListener('input', build));
 FIELDS.forEach(f => $(f).addEventListener('change', build));
@@ -1686,7 +1693,9 @@ function build(){
   const toAttach = [sMode === 'upload' ? 'the schedule' : null, tMode === 'upload' ? 'the task sheet' : null, 'the student work'].filter(Boolean);
   $('how2').textContent = `Attach ${toAttach.length > 1 ? toAttach.slice(0,-1).join(', ') + ' and ' + toAttach.slice(-1) : toAttach[0]} in the same message, then send.`;
   $('savebox').hidden = !(purpose === 'class' && $('cl-html').checked);
-  if(!tasks.length || fbBlocked || docBlocked){ $('prompt').value=''; $('pmeta').textContent=''; saveSetup(); return; }
+  if(!tasks.length || fbBlocked || docBlocked){ $('prompt').value=''; $('pmeta').textContent='';
+    outState(fbBlocked ? 'Nothing to copy yet: tick the conditions-of-assessment box in step 4.' : docBlocked ? 'Nothing to copy yet: paste the schedule and task sheet in step 4, or choose to attach them.' : 'Nothing to copy yet: add at least one task in step 4.');
+    saveSetup(); return; }
   const txt = composePrompt({
     s: sel.std, sub: D().subjects[sel.subject], stage: D().meta.stage, subject: sel.subject,
     name: $('a-name').value.trim(), focus: $('a-focus').value.trim(), tasks,
@@ -1699,7 +1708,7 @@ function build(){
     schedMode: sMode, taskMode: tMode, schedText: $('sched-text').value.trim(), taskText: $('task-text').value.trim(),
     today: new Date().toLocaleDateString('en-NZ', { day:'numeric', month:'long', year:'numeric' })
   });
-  $('prompt').value = txt;
+  $('prompt').value = txt; outState('');
   const words = txt.split(/\s+/).length;
   $('pmeta').textContent = `AS${sel.std.code} · ${{grade:'grading',feedback:'feedback',class:'class sheet'}[purpose]} · ${words.toLocaleString('en-NZ')} words`;
   saveSetup();
@@ -1774,6 +1783,11 @@ $('reset').onclick = () => {
 };
 
 /* ---- copy ---- */
+function outState(why){
+  const a = $('copy').parentElement; a.classList.toggle('empty', !!why); $('why').textContent = why;
+  $('copy').setAttribute('aria-disabled', why ? 'true' : 'false');
+  a.querySelector('[data-launch]').setAttribute('aria-disabled', why ? 'true' : 'false');
+}
 async function copyPrompt(){
   const t = $('prompt'); if(!t.value) return false;
   try{ await navigator.clipboard.writeText(t.value); }
@@ -1785,7 +1799,7 @@ $('copy').onclick = async () => {
   const b = $('copy'); b.textContent = 'Copied ✓'; b.classList.add('ok');
   setTimeout(() => { b.textContent = 'Copy prompt'; b.classList.remove('ok'); }, 1800);
 };
-document.querySelectorAll('[data-launch]').forEach(a => a.addEventListener('click', copyPrompt));
+document.querySelectorAll('[data-launch]').forEach(a => a.addEventListener('click', e => { if(!$('prompt').value){ e.preventDefault(); return; } copyPrompt(); }));
 
 /* dismissible notices: remembered in this browser only */
 (function(){
@@ -1800,8 +1814,8 @@ document.querySelectorAll('[data-launch]').forEach(a => a.addEventListener('clic
   if(show) show.addEventListener('click',()=>{ seen={}; try{ localStorage.removeItem(KEY); }catch(e){} apply(); window.scrollTo({top:0,behavior:'smooth'}); });
   apply();
 })();
-const PROMPT_VERSION = 'Build 19 (15 Nov 2026)';
-$('build').textContent = 'Build 19 · Levels 1–3 · moderation, practice exams and standards information · NZQA sources checked October 2026';
+const PROMPT_VERSION = 'Build 19.1 (1 Dec 2026)';
+$('build').textContent = 'Build 19.1 · Levels 1–3 · moderation, practice exams and standards information · NZQA sources checked October 2026';
 document.body.dataset.kind = 'int';
 /* ---- data freshness: the standards, specifications and cut scores here were checked for the 2026 year ---- */
 (function(){
